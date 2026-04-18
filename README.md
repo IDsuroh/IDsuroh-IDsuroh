@@ -19,15 +19,6 @@
 ## 💡 Current Focus
 - Networking and systems programming
 - Cybersecurity fundamentals
-- Linux and backend fundamentals
-- Building strong C/C++ foundations
-
-## 🔍 Interests
-- Information Security
-- System Security
-- Networking
-- Backend Development
-- Linux Systems
 
 ## 🎓 Education
 - **Sogang University** | Bachelor’s Degree in Communication *(2017.03 ~ 2023.12)*
