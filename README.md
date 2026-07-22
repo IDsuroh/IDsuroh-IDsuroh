@@ -4,7 +4,7 @@
 <p align="center">
   <strong style="font-size: 32px;">Hello 👋 I'm Sungyop Roh</strong>
   <br>
-  From South Korea, currently based in Portugal
+  From South Korea
   <br>
   I am currently studying <strong style="font-size: 32px;">Systems Programming in 42 and Cybersecurity in Ironhack</strong>
 </p>
